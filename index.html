@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en" class="h-100">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lost & Found ID</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+
+<style>
+  body {
+    background-image: url('/picture/“Animated\ modern\ web\ app\ hero\ background\ focused\ on\ a\ realistic\ human\ hand\ holdi.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+  }
+
+  /* Optional dark overlay for readability */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: -1;
+  }
+
+  /* Makes text readable on image */
+  .container {
+    color: white;
+  }
+</style>
+</head>
+
+<body class="bg-dark text-white">
+
+<!-- HEADER -->
+<header class="p-5 bg-black text-white">
+  <div class="container d-flex justify-content-between">
+    <h3>Lost & Found ID</h3>
+    <nav class="nav-masthead">
+      <a class="text-white me-3" href="#">Home</a>
+      <a class="text-white me-3" href="#found">Report Found</a>
+      <a class="text-white me-3" href="#lost">Report Lost</a>
+      <a class="text-white" href="#about-us">About</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="container py-5 text-center">
+  <h1 class="mb-4">Lost & Found ID</h1>
+  <p class="lead">Find or report lost identification documents quickly</p>
+
+  <!-- ✅ UPDATED SEARCH -->
+  <form class="d-flex justify-content-center mt-4" onsubmit="searchID(event)">
+    <input id="searchInput" class="form-control w-50 me-2" type="search" placeholder="Enter ID number">
+    <button class="btn btn-primary">Search</button>
+  </form>
+
+  <!-- ✅ RESULTS DISPLAY -->
+  <div id="results" class="mt-4"></div>
+
+  <!-- Actions -->
+  <div class="mt-5">
+    <a href="#found" class="btn btn-success me-3">Report Found ID</a>
+    <a href="#lost" class="btn btn-warning">Report Lost ID</a>
+  </div>
+</div>
+
+
+
+
+    <!-- ABOUT -->
+    <section id="about-us" class="py-5 bg-primary">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <h2 class="mb-4">About ID Lost & Found</h2>
+            <p class="lead">
+            At ID Lost & Found, we believe that finding lost identification documents should be simple and efficient. That’s why we created a platform designed to help people quickly report and locate lost or found IDs.
+            Our mission is to provide a reliable and user-friendly solution for ID management, ensuring that people can easily recover their important documents when they are lost.
+            </p>
+            <a href="#prices" class="btn btn-primary mt-3">View Plans</a>
+          </div>
+          <div class="col-md-6 text-center">
+            <img src="/picture/ChatGPT Image May 9, 2026, 07_03_25 PM.png" alt="Medical Team" class="img-fluid rounded shadow-sm">
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-- REPORT FOUND -->
+<section id="found" class="py-5 text-dark">
+  <div class="container">
+    <div class="card p-4 card-header text-center bg-light  text-dark">
+      <h2 class="mb-3">Report Found ID</h2>
+
+      <form>
+         <div class="mb-3">
+          <input type="text" class="form-control" placeholder="Full Name">
+        </div>
+
+         <div class="mb-3">
+          <input type="text" class="form-control" placeholder="Surname">
+        </div>
+
+
+        <div class="mb-3">
+          <input type="text" class="form-control" placeholder="ID Number (or last 4 digits)">
+        </div>
+
+        <div class="mb-3">
+          <input type="text" class="form-control" placeholder="Location Found">
+        </div>
+
+        <div class="mb-3">
+          <input type="file" class="form-control">
+        </div>
+
+        <div class="mb-3">
+          <input type="text" class="form-control" placeholder="Your Contact (Phone/Email)">
+        </div>
+
+        <button class="btn btn-primary px-5">Submit Found ID</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- REPORT LOST -->
+<section id="lost" class="py-5 text-dark">
+  <div class="container">
+    <div class="card p-4 card-header text-center bg-light text-dark">
+      <h2 class="mb-3">Report Lost ID</h2>
+
+      <form>
+        <div class="mb-3">
+          <input type="text" class="form-control" placeholder="Full Name">
+        </div>
+
+          <div class="mb-3">
+            <input type="text" class="form-control" placeholder="Surname">
+          </div>
+          
+        <div class="mb-3">
+          <input type="text" class="form-control" placeholder="ID Number">
+        </div>
+
+        <div class="mb-3">
+          <input type="text" class="form-control" placeholder="Last Seen Location">
+        </div>
+
+      
+        <div class="mb-3">
+          <input type="file" class="form-control">
+        </div>
+
+
+        <div class="mb-3">
+          <input type="text" class="form-control" placeholder="Your Contact (Phone/Email)">
+        </div>
+
+        <button class="btn btn-primary px-5">Submit Lost Report</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- CONTACT -->
+    <section id="contact-us" class="py-5 ">
+      <div class="container">
+        <div class="card p-5 text-center bg-light text-dark">
+          <h1>Let's Connect</h1>
+          <p class="lead">We would love to hear from you.</p>
+          <div>
+            <a class="fs-2" href="https://www.facebook.com/share/16C1DLy7d5/" target="_blank"><i class="bi bi-facebook m-2"></i></a>
+            <a class="fs-2" href="https://www.linkedin.com/in/nhlakanipho-mkhwanazi-aba854383" target="_blank"><i class="bi bi-linkedin m-2"></i></a>
+            <a class="fs-2" href="https://www.instagram.com/niphocare" target="_blank"><i class="bi bi-instagram m-2"></i></a>
+            <a class="fs-2" href="https://wa.me/+27712914234" target="_blank"><i class="bi bi-whatsapp m-2"></i></a>
+            <a class="fs-2" href="https://x.com/niphocare" target="_blank"><i class="bi bi-twitter-x m-2"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-- FOOTER -->
+<footer class="text-center py-4">
+  <p class="mb-0">Built by Nhlakanipho Mkhwanazi</p>
+</footer>
+
+<!-- ✅ JAVASCRIPT (PLACED AT BOTTOM - IMPORTANT) -->
+<script>
+const foundIDs = [
+  { id: "1234567890123", name: "John Doe", location: "Johannesburg" },
+  { id: "085", name: "Nonhlanhla Mkhwanazi", location: "Johannesburg"}
+];
+
+function searchID(e) {
+  e.preventDefault();
+
+  const query = document.getElementById("searchInput").value;
+  const resultsDiv = document.getElementById("results");
+
+  const match = foundIDs.find(item =>
+    item.id.includes(query) || item.name.toLowerCase().includes(query.toLowerCase())
+  );
+
+  if (match) {
+    resultsDiv.innerHTML = `
+      <div class="card p-3 bg-success text-white">
+        <h4>Match Found</h4>
+        <p>Name: ${match.name}</p>
+        <p>ID: ****${match.id.slice(-4)}</p>
+        <p>Location: ${match.location}</p>
+      </div>
+    `;
+  } else {
+    resultsDiv.innerHTML = `
+      <div class="card p-3 bg-warning text-dark">
+        <h4>No Match Found</h4>
+        <p>We don’t have this ID yet.</p>
+
+        <button class="btn btn-dark mt-2" onclick="reportLost('${query}')">
+          Report this ID as Lost
+        </button>
+      </div>
+    `;
+  }
+}
+
+function reportLost(query) {
+  alert("Redirecting to lost ID form with: " + query);
+}
+</script>
+
+</body>
+</html>
